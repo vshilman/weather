@@ -1,1 +1,177 @@
-(0, eval)(atob("KCgpID0+IHsKICAgIGNvbnN0IFNUQVJUID0gOCAqIDYwOwogICAgY29uc3QgRU5EID0gMjMgKiA2MDsKICAgIGNvbnN0IElOVEVSVkFMID0gMzAgKiA2MCAqIDEwMDA7IC8vIEV2ZXJ5IDE1IG1pbnV0ZXMKCiAgICAvLyBTdG9wIHByZXZpb3VzIGluc3RhbmNlIGlmIHJ1bm5pbmcKICAgIGlmICh3aW5kb3cub3V0bG9va01lZXRpbmdUaW1lcikgewogICAgICAgIGNsZWFySW50ZXJ2YWwod2luZG93Lm91dGxvb2tNZWV0aW5nVGltZXIpOwogICAgICAgIHNwZWVjaFN5bnRoZXNpcy5jYW5jZWwoKTsKICAgIH0KCiAgICBsZXQgcnVubmluZyA9IGZhbHNlOwoKICAgIGFzeW5jIGZ1bmN0aW9uIGNoZWNrTWVldGluZ3MoKSB7CiAgICAgICAgLy8gUHJldmVudCBvdmVybGFwcGluZyBleGVjdXRpb25zCiAgICAgICAgaWYgKHJ1bm5pbmcpIHJldHVybjsKICAgICAgICBydW5uaW5nID0gdHJ1ZTsKCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY29uc3QgcGFyc2VUaW1lID0gKGhvdXIsIG1pbnV0ZSwgcGVyaW9kKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgaCA9IE51bWJlcihob3VyKTsKICAgICAgICAgICAgICAgIGNvbnN0IG0gPSBOdW1iZXIobWludXRlIHx8IDApOwoKICAgICAgICAgICAgICAgIGlmIChwZXJpb2Q/LnRvVXBwZXJDYXNlKCkgPT09ICJQTSIgJiYgaCAhPT0gMTIpIGggKz0gMTI7CiAgICAgICAgICAgICAgICBpZiAocGVyaW9kPy50b1VwcGVyQ2FzZSgpID09PSAiQU0iICYmIGggPT09IDEyKSBoID0gMDsKCiAgICAgICAgICAgICAgICByZXR1cm4gaCAqIDYwICsgbTsKICAgICAgICAgICAgfTsKCiAgICAgICAgICAgIGNvbnN0IHRpbWVSZWdleCA9CiAgICAgICAgICAgICAgICAvXGIoMVswLTJdfDA/WzEtOV0pOj8oWzAtNV1cZCk/XHMqKEFNfFBNKVxiL2dpOwoKICAgICAgICAgICAgY29uc3QgZWxlbWVudHMgPSBbCiAgICAgICAgICAgICAgICAuLi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKAogICAgICAgICAgICAgICAgICAgICdbZGF0YS10ZXN0aWQqPSJldmVudCJdLCAnICsKICAgICAgICAgICAgICAgICAgICAnW2RhdGEtYXV0b21hdGlvbi10eXBlKj0iZXZlbnQiXSwgJyArCiAgICAgICAgICAgICAgICAgICAgJ1tjbGFzcyo9ImNhbGVuZGFyRXZlbnQiXSwgJyArCiAgICAgICAgICAgICAgICAgICAgJ1tyb2xlPSJidXR0b24iXVthcmlhLWxhYmVsXScKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgXTsKCiAgICAgICAgICAgIGNvbnN0IG1lZXRpbmdzID0gW107CgogICAgICAgICAgICBlbGVtZW50cy5mb3JFYWNoKGVsID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IHRleHQgPSBbCiAgICAgICAgICAgICAgICAgICAgZWwuZ2V0QXR0cmlidXRlKCJhcmlhLWxhYmVsIiksCiAgICAgICAgICAgICAgICAgICAgZWwuZ2V0QXR0cmlidXRlKCJ0aXRsZSIpLAogICAgICAgICAgICAgICAgICAgIGVsLmlubmVyVGV4dAogICAgICAgICAgICAgICAgXS5maWx0ZXIoQm9vbGVhbikuam9pbigiICIpOwoKICAgICAgICAgICAgICAgIGlmICghdGV4dC50cmltKCkpIHJldHVybjsKCiAgICAgICAgICAgICAgICBpZiAoL2FsbC5kYXl8cmVtaW5kZXJ8dGFza3xjYW5jZWxsZWR8Y2FuY2VsZWQvaS50ZXN0KHRleHQpKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGNvbnN0IG1hdGNoZXMgPSBbLi4udGV4dC5tYXRjaEFsbCh0aW1lUmVnZXgpXTsKICAgICAgICAgICAgICAgIGlmIChtYXRjaGVzLmxlbmd0aCA8IDIpIHJldHVybjsKCiAgICAgICAgICAgICAgICBjb25zdCBzdGFydCA9IHBhcnNlVGltZSgKICAgICAgICAgICAgICAgICAgICBtYXRjaGVzWzBdWzFdLAogICAgICAgICAgICAgICAgICAgIG1hdGNoZXNbMF1bMl0sCiAgICAgICAgICAgICAgICAgICAgbWF0Y2hlc1swXVszXQogICAgICAgICAgICAgICAgKTsKCiAgICAgICAgICAgICAgICBjb25zdCBlbmQgPSBwYXJzZVRpbWUoCiAgICAgICAgICAgICAgICAgICAgbWF0Y2hlc1sxXVsxXSwKICAgICAgICAgICAgICAgICAgICBtYXRjaGVzWzFdWzJdLAogICAgICAgICAgICAgICAgICAgIG1hdGNoZXNbMV1bM10KICAgICAgICAgICAgICAgICk7CgogICAgICAgICAgICAgICAgaWYgKHN0YXJ0IDwgU1RBUlQgfHwgZW5kID4gRU5EIHx8IGVuZCA8PSBzdGFydCkgcmV0dXJuOwoKICAgICAgICAgICAgICAgIG1lZXRpbmdzLnB1c2goewogICAgICAgICAgICAgICAgICAgIHRpdGxlOiBlbC5pbm5lclRleHQ/LnRyaW0oKS5zcGxpdCgiXG4iKVswXSB8fCAiTWVldGluZyIsCiAgICAgICAgICAgICAgICAgICAgc3RhcnQ6IG1hdGNoZXNbMF1bMF0sCiAgICAgICAgICAgICAgICAgICAgZW5kOiBtYXRjaGVzWzFdWzBdLAogICAgICAgICAgICAgICAgICAgIHN0YXJ0TWludXRlczogc3RhcnQsCiAgICAgICAgICAgICAgICAgICAgZW5kTWludXRlczogZW5kCiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfSk7CgogICAgICAgICAgICBjb25zdCB1bmlxdWUgPSBbCiAgICAgICAgICAgICAgICAuLi5uZXcgTWFwKAogICAgICAgICAgICAgICAgICAgIG1lZXRpbmdzLm1hcChtID0+IFsKICAgICAgICAgICAgICAgICAgICAgICAgYCR7bS50aXRsZX0tJHttLnN0YXJ0fS0ke20uZW5kfWAsCiAgICAgICAgICAgICAgICAgICAgICAgIG0KICAgICAgICAgICAgICAgICAgICBdKQogICAgICAgICAgICAgICAgKS52YWx1ZXMoKQogICAgICAgICAgICBdOwoKICAgICAgICAgICAgdW5pcXVlLnNvcnQoCiAgICAgICAgICAgICAgICAoYSwgYikgPT4gYS5zdGFydE1pbnV0ZXMgLSBiLnN0YXJ0TWludXRlcwogICAgICAgICAgICApOwoKICAgICAgICAgICAgY29uc29sZS50YWJsZSh1bmlxdWUpOwoKICAgICAgICAgICAgLy8gQ2hlY2sgY3VycmVudCB0aW1lCiAgICAgICAgICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCk7CiAgICAgICAgICAgIGNvbnN0IGN1cnJlbnRNaW51dGVzID0KICAgICAgICAgICAgICAgIG5vdy5nZXRIb3VycygpICogNjAgKyBub3cuZ2V0TWludXRlcygpOwoKICAgICAgICAgICAgLy8gT25seSBhbm5vdW5jZSBiZXR3ZWVuIDggQU0gYW5kIDExIFBNCiAgICAgICAgICAgIGlmIChjdXJyZW50TWludXRlcyA8IFNUQVJUIHx8IGN1cnJlbnRNaW51dGVzID49IEVORCkgewogICAgICAgICAgICAgICAgY29uc29sZS5sb2coIk91dHNpZGUgYW5ub3VuY2VtZW50IGhvdXJzLiIpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBEbyBub3Qgc3BlYWsgZHVyaW5nIGEgc2NoZWR1bGVkIG1lZXRpbmcKICAgICAgICAgICAgY29uc3QgYWN0aXZlTWVldGluZyA9IHVuaXF1ZS5maW5kKAogICAgICAgICAgICAgICAgbSA9PgogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRNaW51dGVzID49IG0uc3RhcnRNaW51dGVzICYmCiAgICAgICAgICAgICAgICAgICAgY3VycmVudE1pbnV0ZXMgPCBtLmVuZE1pbnV0ZXMKICAgICAgICAgICAgKTsKCiAgICAgICAgICAgIGlmIChhY3RpdmVNZWV0aW5nKSB7CiAgICAgICAgICAgICAgICBjb25zb2xlLmxvZygKICAgICAgICAgICAgICAgICAgICBgQ3VycmVudGx5IGluIG1lZXRpbmc6ICR7YWN0aXZlTWVldGluZy50aXRsZX0uIFNwZWVjaCBza2lwcGVkLmAKICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmICh1bmlxdWUubGVuZ3RoID09PSAwKSB7CiAgICAgICAgICAgICAgICBjb25zb2xlLmxvZygiTm8gbWVldGluZ3Mgc2NoZWR1bGVkIHRvZGF5LiIpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CgogICAgICAgICAgICBzcGVlY2hTeW50aGVzaXMuY2FuY2VsKCk7CgogICAgICAgICAgICBmdW5jdGlvbiBzcGVhaxh0ZXh0KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UocmVzb2x2ZSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgdXR0ZXJhbmNlID0KICAgICAgICAgICAgICAgICAgICAgICAgbmV3IFNwZWVjaFN5bnRoZXNpc1V0dGVyYW5jZSh0ZXh0KTsKCiAgICAgICAgICAgICAgICAgICAgdXR0ZXJhbmNlLmxhbmcgPSAiZW4tVVMiOwogICAgICAgICAgICAgICAgICAgIHV0dGVyYW5jZS5yYXRlID0gMC45OwogICAgICAgICAgICAgICAgICAgIHV0dGVyYW5jZS5waXRjaCA9IDE7CiAgICAgICAgICAgICAgICAgICAgdXR0ZXJhbmNlLnZvbHVtZSA9IDE7CgogICAgICAgICAgICAgICAgICAgIHV0dGVyYW5jZS5vbmVuZCA9IHJlc29sdmU7CiAgICAgICAgICAgICAgICAgICAgdXR0ZXJhbmNlLm9uZXJyb3IgPSByZXNvbHZlOwoKICAgICAgICAgICAgICAgICAgICBzcGVlY2hTeW50aGVzaXMuc3BlYWsodXR0ZXJhbmNlKTsKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9CgogICAgICAgICAgICBhd2FpdCBzcGVhaygKICAgICAgICAgICAgICAgIGBZb3UgaGF2ZSAke3VuaXF1ZS5sZW5ndGh9IHNjaGVkdWxlZCBtZWV0aW5ncyB0b2RheS5gCiAgICAgICAgICAgICk7CgogICAgICAgICAgICBmb3IgKGNvbnN0IG1lZXRpbmcgb2YgdW5pcXVlKSB7CiAgICAgICAgICAgICAgICBhd2FpdCBzcGVhaygKICAgICAgICAgICAgICAgICAgICBgJHttZWV0aW5nLnRpdGxlfS4gYCArCiAgICAgICAgICAgICAgICAgICAgYFN0YXJ0cyBhdCAke21lZXRpbmcuc3RhcnR9LiBgICsKICAgICAgICAgICAgICAgICAgICBgRW5kcyBhdCAke21lZXRpbmcuZW5kfS5gCiAgICAgICAgICAgICAgICApOwogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgICAgY29uc29sZS5lcnJvcigiTWVldGluZyBhbm5vdW5jZXIgZXJyb3I6IiwgZXJyb3IpOwogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJ1bm5pbmcgPSBmYWxzZTsKICAgICAgICB9CiAgICB9CgogICAgLy8gUnVuIGltbWVkaWF0ZWx5CiAgICBjaGVja01lZXRpbmdzKCk7CgogICAgLy8gUnVuIGV2ZXJ5IDE1IG1pbnV0ZXMKICAgIHdpbmRvdy5vdXRsb29rTWVldGluZ1RpbWVyID0gc2V0SW50ZXJ2YWwoCiAgICAgICAgY2hlY2tNZWV0aW5ncywKICAgICAgICBJTlRFUlZBTAogICAgKTsKCiAgICBjb25zb2xlLmxvZygKICAgICAgICAiT3V0bG9vayBtZWV0aW5nIGFubm91bmNlciBzdGFydGVkLiBSdW5uaW5nIGV2ZXJ5IDE1IG1pbnV0ZXMuIgogICAgKTsKfSkoKTsK"));
+(() => {
+    const START = 8 * 60;
+    const END = 23 * 60;
+    const INTERVAL = 30 * 60 * 1000; // Every 15 minutes
+
+    // Stop previous instance if running
+    if (window.outlookMeetingTimer) {
+        clearInterval(window.outlookMeetingTimer);
+        speechSynthesis.cancel();
+    }
+
+    let running = false;
+
+    async function checkMeetings() {
+        // Prevent overlapping executions
+        if (running) return;
+        running = true;
+
+        try {
+            const parseTime = (hour, minute, period) => {
+                let h = Number(hour);
+                const m = Number(minute || 0);
+
+                if (period?.toUpperCase() === "PM" && h !== 12) h += 12;
+                if (period?.toUpperCase() === "AM" && h === 12) h = 0;
+
+                return h * 60 + m;
+            };
+
+            const timeRegex =
+                /\b(1[0-2]|0?[1-9]):?([0-5]\d)?\s*(AM|PM)\b/gi;
+
+            const elements = [
+                ...document.querySelectorAll(
+                    '[data-testid*="event"], ' +
+                    '[data-automation-type*="event"], ' +
+                    '[class*="calendarEvent"], ' +
+                    '[role="button"][aria-label]'
+                )
+            ];
+
+            const meetings = [];
+
+            elements.forEach(el => {
+                const text = [
+                    el.getAttribute("aria-label"),
+                    el.getAttribute("title"),
+                    el.innerText
+                ].filter(Boolean).join(" ");
+
+                if (!text.trim()) return;
+
+                if (/all.day|reminder|task|cancelled|canceled/i.test(text)) {
+                    return;
+                }
+
+                const matches = [...text.matchAll(timeRegex)];
+                if (matches.length < 2) return;
+
+                const start = parseTime(
+                    matches[0][1],
+                    matches[0][2],
+                    matches[0][3]
+                );
+
+                const end = parseTime(
+                    matches[1][1],
+                    matches[1][2],
+                    matches[1][3]
+                );
+
+                if (start < START || end > END || end <= start) return;
+
+                meetings.push({
+                    title: el.innerText?.trim().split("\n")[0] || "Meeting",
+                    start: matches[0][0],
+                    end: matches[1][0],
+                    startMinutes: start,
+                    endMinutes: end
+                });
+            });
+
+            const unique = [
+                ...new Map(
+                    meetings.map(m => [
+                        `${m.title}-${m.start}-${m.end}`,
+                        m
+                    ])
+                ).values()
+            ];
+
+            unique.sort(
+                (a, b) => a.startMinutes - b.startMinutes
+            );
+
+            console.table(unique);
+
+            // Check current time
+            const now = new Date();
+            const currentMinutes =
+                now.getHours() * 60 + now.getMinutes();
+
+            // Only announce between 8 AM and 11 PM
+            if (currentMinutes < START || currentMinutes >= END) {
+                console.log("Outside announcement hours.");
+                return;
+            }
+
+            // Do not speak during a scheduled meeting
+            const activeMeeting = unique.find(
+                m =>
+                    currentMinutes >= m.startMinutes &&
+                    currentMinutes < m.endMinutes
+            );
+
+            if (activeMeeting) {
+                console.log(
+                    `Currently in meeting: ${activeMeeting.title}. Speech skipped.`
+                );
+                return;
+            }
+
+            if (unique.length === 0) {
+                console.log("No meetings scheduled today.");
+                return;
+            }
+
+            speechSynthesis.cancel();
+
+            function speak(text) {
+                return new Promise(resolve => {
+                    const utterance =
+                        new SpeechSynthesisUtterance(text);
+
+                    utterance.lang = "en-US";
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1;
+                    utterance.volume = 1;
+
+                    utterance.onend = resolve;
+                    utterance.onerror = resolve;
+
+                    speechSynthesis.speak(utterance);
+                });
+            }
+
+            await speak(
+                `You have ${unique.length} scheduled meetings today.`
+            );
+
+            for (const meeting of unique) {
+                await speak(
+                    `${meeting.title}. ` +
+                    `Starts at ${meeting.start}. ` +
+                    `Ends at ${meeting.end}.`
+                );
+            }
+        } catch (error) {
+            console.error("Meeting announcer error:", error);
+        } finally {
+            running = false;
+        }
+    }
+
+    // Run immediately
+    checkMeetings();
+
+    // Run every 15 minutes
+    window.outlookMeetingTimer = setInterval(
+        checkMeetings,
+        INTERVAL
+    );
+
+    console.log(
+        "Outlook meeting announcer started. Running every 15 minutes."
+    );
+})();
